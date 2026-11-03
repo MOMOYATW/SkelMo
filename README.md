@@ -1,6 +1,6 @@
 # SkelMo: Universal Skeletal Motion Generation for 3D Rigged Shapes
 
-[Project page](https://research.davytao.me/skelmo/) · [Paper](https://arxiv.org/abs/2606.01518)
+[Project page](https://research.davytao.me/skelmo/) · [Paper](https://arxiv.org/abs/2606.01518) · [Dataset](https://huggingface.co/datasets/momoya2000/SkelMo)
 
 Official implementation of **SkelMo: Universal Skeletal Motion Generation for 3D Rigged Shapes** (ECCV 2026) by Ye Tao, Yuxin Yao, Kendong Liu, Dapeng Wu, and Junhui Hou.
 
@@ -26,7 +26,13 @@ Download the [checkpoint bundle](https://drive.google.com/file/d/1ZJ4BKAkn4ms21t
 
 </details>
 
-The processed training dataset is not included. The checkpoint's `args.json` records its configuration.
+The checkpoint's `args.json` records its configuration.
+
+## Dataset
+
+Download the [SkelMo Skeletal Motion Release v1 on Hugging Face](https://huggingface.co/datasets/momoya2000/SkelMo): **20,316 BVH motion clips** with fixed splits, source and licensing metadata, and checksums.
+
+This BVH companion release does not include meshes, skinning weights, rendered videos, or the complete processed training tensors. See the dataset card for source asset links, download instructions, and per-asset licenses.
 
 ## Citation
 
